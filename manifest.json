@@ -4,8 +4,12 @@
   "version": "1.0",
   "manifest_version": 3,
   "action": {
-    "default_popup": "hello.html",
+    "default_popup": "popup.html",
     "default_icon": "boomini.png"
+  },
+  "permissions": ["bookmarks", "storage"],
+  "background": {
+    "service_worker": "background.js"
   },
   "icons": {
     "128": "boomini.png"
