@@ -1,3 +1,5 @@
+import { extractFolders } from './scripts/extract-folders.js';
+
 const listEl = document.getElementById('bookmark-list');
 const searchEl = document.getElementById('search');
 

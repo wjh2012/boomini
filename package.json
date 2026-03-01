@@ -2,5 +2,17 @@
   "name": "boomini",
   "version": "1.0.0",
   "description": "",
-  "private": true
+  "private": true,
+  "scripts": {
+    "build": "rollup -c rollup.config.mjs"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "rollup": "^4.59.0",
+    "rollup-plugin-copy": "^3.5.0"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0"
+  }
 }
